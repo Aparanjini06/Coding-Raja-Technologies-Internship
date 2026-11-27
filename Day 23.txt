@@ -1,0 +1,148 @@
+Day 23
+----------
+
+Interfaces
+-----------
+interface is a set of specification to a classes.
+
+inside interface every method is always abstract whether we are declared or not so hence 100% pure abstract classes is also called as interface
+
+contract between client and service provider is called as interface
+
+any service requirement specification(SRS) is called as interface
+
+summery definition
+==================
+
+declaration of interface
+------------------------
+save the file name as interface-name.java
+
+interface interface-name {
+	abstract methods();
+}
+
+
+implementing an interface
+===========================
+
+public class class-name implements interface-name {
+//implement all abstract methods
+//provide non-abstract methods.
+}
+
+
+variable -public static final
+methods - public abstract
+
+extends vs implements
+----------------------
+A class can extend only one class at a time.
+
+ex:
+---
+class A {
+}
+class B extends A{//valid
+}
+class B extends A,C -->invalid (multiple inheritance is not support)
+
+a class can implement any number of interfaces at a time
+
+ex:
+----
+interface A {
+}
+interface B {
+}
+class C implements A,B {
+}
+
+
+a class can extend a class and implement any number of interfaces at a time
+
+ex:
+---
+class X {
+}
+class Y {
+}
+interface A{
+}
+interface B{
+}
+interface C{
+}
+class Z extends Y implements A,B,C{
+}
+
+
+
+an interface can extend any number of interfaces simultaneously.
+
+ex:
+---
+interface X{
+}
+interface Y{
+}
+interface Z{
+}
+interface A extends X,Y,Z {
+}
+
+Marker Interface
+----------------
+if an interface doesn't contain any methods by implementing that interface if our objects will get some ability such type of interfaces are called marker interfaces.
+
+example:
+-----------
+Serializable
+Cloneable
+RandomAccess
+
+without having any methods in the marker interface how objects will get ability?
+----------------------------------------------------------------------------------
+internally JVM is responsible to provide required ability.
+
+why JVM is providing the required ability in marker interface?
+--------------------------------------------------------------
+to reduce complexity of programming
+
+
+Adapter design pattern
+=======================
+the adapter pattern allows incompatible interfaces to work together. it acts as a single bridge between two incompatible interfaces.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

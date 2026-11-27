@@ -1,0 +1,121 @@
+Day 33
+-------
+HashTable
+----------
+1. The underlying data structure is HashTable
+2. insertion order is not preserved and it is based on some Hash Code of the keys
+3. Heterogeneous Objects are allowed for both keys and values
+4. Null key or Null Value is not allowed otherwise we will get NullPointerException
+5. Duplicate keys are not allowed but values can be duplicated
+6. every method present inside HashTable is Synchronized and hence HashTable is Thread-safe
+
+what are the difference between HashMap and Hashtable?
+------------------------------------------------------
+HashMap was not a legacy collection 
+   Hashtable is a legacy collection
+
+2. HashMap is able to allow only one null element at the keys side and any number of null elements at values side
+   Hashtable is not allowing null elements at the both keys and values.id we add null element then JUM will raise an
+   execution
+   like java.lang.NullPointerException
+
+3. HashMap is not a synchronized.
+   Hashtable is a synchronized collection.
+
+4. HashMap allows multiple threads at a time to access data.
+   Hashtable allows only one thread at a time.
+
+5. HashMap follows parallel execution over Threads.
+   Hashtable follows sequential execution over Threads.
+
+6. HashMap reduces application execution time.
+   Hashtable increases application execution time.
+
+7. It increases application performance.
+   Hashtable reduces application performance.
+
+8. It not giving guarantee for data consistency.
+   Hashtable gives guarantee for data consistency.
+
+9. It is not a Thread safe.
+   It is a Thread safe.
+
+java 8 features
+---------------
+1. Lambda Expressions
+----------------------
+History: lambda calculus was introduced in 1930. it perform mathematical operations
+it later influenced functional programming languages such as lisp. which is the first programming language to use lambda expressions
+many modern languages now support lambda expressions. C#, c, c++, python, ruby and finally in java(version 8)
+the main objective of lambda expressions is to bring functional programming benefits into java.
+making code more concise, flexible, readable.
+
+what is lambda expression
+--------------------------
+A lambda expression is a nameless(anonymous) functions that has
+1. no name
+2. no return type
+3. no access modifier
+
+Rules for Lambda Expression
+---------------------------
+1. Lambda expression can have zero or more parameter
+	()->System.out.println("Hi");
+
+2. parameters types can be omitted if compiler can infer them
+	(a,b) -> System.out.println(a+b);
+
+3. Paranthesis can be omitted for one parameter only
+	a->System.out.println(a);
+
+4. multiple statement must be enclosed with {}
+	(x,y)->{int z=x+y;
+	System.out.println(z);
+
+5. return statement can be omitted if only one expression exists
+	(x,y)->x+y;
+
+functional interfaces
+--------------------
+if an interface can contain single abstract method such type of interfaces are called as functional interfaces
+
+ex:
+---
+comparable-->compareTo();
+Runnable-->run();
+callable-->call;
+
+functional interfaces vs lambda expressions
+-------------------------------------------
+whenever a functional interface is used we can assign a lambda expression to its reference
+
+predefined functional interfaces
+--------------------------------
+predicate
+---------
+1. predicate is a Boolean valued function
+2. it takes one input and return true or false
+introduced in java8 inside java.util.function package
+functional interface: predicate<T>
+abstract method :test();
+
+
+function
+--------
+function performs some operation and returns a result
+takes one input and returns one output.
+present in java.util.function<pakage>
+functional interface:function <T,R>
+Abstract method ->apply(t T);
+
+
+
+
+
+
+
+
+
+
+
+

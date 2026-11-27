@@ -1,0 +1,41 @@
+Day 35
+-------
+Processing mechanism
+--------------------
+this method collects the elements from the Stream and adding to the specified to the collection (indicated by argument)
+1. processing by collect() method
+2. processing by count() method
+3. processing by sorted() method
+4. processing by min() and max() methods
+5. forEach() method.
+6. toArray() method
+7. Stream.of() method
+
+Serialization
+-------------
+the process of saving or writing state of an object to a file is called serialization
+
+but strictly speaking it is the process of converting an object from java supported form to either network supported from or file supported form
+
+by using FileOutputStream and ObjectOutputStream we achieve serialization process
+
+de-serialization
+----------------
+the process of reading state of an object to a file is called serialization
+but strictly speaking it is the process of converting an object from java file supported form or network supported from to java supported form
+
+by using fileinputstream and objectinputStream we can achieve de-serialization
+
+steps to prepare Serialization and De-Serialization
+----------------------------------------------------
+1. create a java that implements Serializable
+2. create FileOutputStream Object
+3. create ObjectOutputStream
+4. write that object to file using writeObject() method.
+close the FileOutputObjectOutputStreams
+
+steps to perform De-Serialization
+----------------------------------
+1. Create FileInputStream from the corresponding file.
+2. create ObjectInputStream w.r.t
+3. type casting 

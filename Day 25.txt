@@ -1,0 +1,183 @@
+Day 25
+------
+Exception Handling
+-------------------
+what is exception: An unwanted and unexpected events that disturbs normal flow of the program is called as exception
+ex:	tyrepuncheredException
+	penNotWorkingException
+	SleepingException
+
+it is highly recommended to handle exceptions
+the main objective of exception handling is graceful(normal) termination of the program.
+
+what is the meaning of exception handling?
+==========================================
+exception handling means doesn't repairing and exception. we have to define alternative way to continue rest of the program normally this way of "defining alternative is nothing but exception handling".
+
+what are errors?
+errors in java represent serious problems that applications should not try to catch or handle. they indicates issues with java virtual machine(JVM) or system level problems that are beyond control of the application.
+
+characteristics of errors
+-------------------------
+Occurs at run time.
+usually indicates serious system level issues.
+should not be caught or handled by application.
+extend the error class
+ex:
+	OutOfMemoryError, StackOverflowError, VirtualMachineError.
+
+what are exceptions
+--------------------
+exceptions are events that occur during program execution that disturbs the normal flow of instructions they represents conditions that applications can reasonably catch and handle.
+
+characteristics of Exceptions
+-----------------------------
+1. can occur at compile time or run time.
+can be anticipated and handled by developers.
+extends the exception class.
+allow graceful error handling and recovery.
+ex: IOException, SQLException, NumberFormatException.
+
+Types of Exceptions
+-------------------
+there are two types of exceptions
+1.checked exceptions
+---------------------
+the exceptions that are checked at compile time. the compiler ensures that these exceptions are either handled or declared.
+
+Characteristics 
+----------------
+must be handled by using try or catch or declaring throws
+checked at compiler at compile-time
+extend exception class but not RuntimeException.
+represents Recoverable conditions
+
+2.unchecked exceptions
+-------------------------
+Exceptions that are not checked by compiler such type of exceptions are called unchecked exceptions
+
+characteristics
+---------------
+1. no compile time checking required.
+2. extend RuntimeException class but not Exception class
+3. usually indicate Programming Errors.
+
+Note: RuntimeException and its child classes, Errors and its child classes are unchecked and all the remaining are considered as checked exceptions.
+
+Note: weather it is checked or unchecked compulsory it should occur at runtime only there is no chance of occurring any exception at compile time.
+
+partially checked vs fully checked
+----------------------------------
+partially checked
+-----------------
+A checked exception is said to be partially checked if and only if some of its child classes are unchecked.
+
+Fully checked
+--------------
+a exception is said to be fully checked if and only if some of its child classes are also checked.
+
+
+Exception Hierarchy
+-------------------
+
+                     Object
+                       │
+                 Throwable
+                 /        \
+                /          \
+            Error       Exception
+              │              │
+              │              ├─────────────── RuntimeException
+              │              │                     │
+              │              │                     ├── ArithmeticException
+              │              │                     ├── NullPointerException
+              │              │                     ├── ArrayIndexOutOfBoundsException
+              │              │                     ├── StringIndexOutOfBoundsException
+              │              │                     ├── NumberFormatException
+              │              │                     ├── ClassCastException
+              │              │                     └── IllegalArgumentException
+              │              │
+              │              ├── IOException
+              │              │      ├── FileNotFoundException
+              │              │      └── EOFException
+              │              │
+              │              ├── SQLException
+              │              ├── ClassNotFoundException
+              │              ├── InterruptedException
+              │              └── ParseException
+              │
+              ├── StackOverflowError
+              ├── OutOfMemoryError
+              └── VirtualMachineError
+
+
+
+
+exception handling keywords
+---------------------------
+try :risky code
+catch :handling code
+finally :to clean up code
+	finally block is always execute weather an exception occur or not, its like a clean up crew that always does its job.
+
+what are the differences between final, finalize, finally
+
+final
+-----
+final is a modifier applicable for classes, methods, variables
+if a class is declared as final we can't extend that class inheritance is not possible
+if a method is declared as final we cant override that method
+if a variable is declared as final then we can't reassign that variables
+
+finally
+--------
+it is a the block always associated with try catch to maintain cleanup code which should be executed always irrespective of weather exception raised or not 
+raised and whether handled or not handled
+
+
+finalize()
+--------------
+it is a method which should be called by garbage collector always just before destroying an object to perform clean up activities
+Note: to maintain cleanup code finally block is recommended over the finalize() method because we can't except exact behaviour of GC
+
+throw:
+--------
+the throw keyword is used to explicitly throw an exception. its like manually triggering an alarm when you detect a problem 
+syntax:
+---------
+throw new ExceptionType("Error Message");
+key points:
+------------
+used to throw exceptions manually
+can throw both checked exception and unchecked exception
+must be followed by an exception object
+stops normal execution flow
+
+throws:
+------
+the throws keyword is used in method declarations to specify that the method might throw certain exceptions, its like a putting warning sign on a method.
+
+
+Try with Multi catch
+
+
+Exception propagation
+----------------------
+exception propagation means an exception generated in one method is passed(propagated) to the calling method
+until it is handled by a try-catch block.
+
+if a method doesn't handle an exception, java automatically passes it to the caller method
+
+
+Rethrowing Exception
+---------------------
+Rethrowing an Exception means catching an exception and throwing it again using the throw keyword 
+
+
+whereas methods to print exception information
+--------------------------------------------------
+printStackTrace();
+getMessage();
+toString()
+
+

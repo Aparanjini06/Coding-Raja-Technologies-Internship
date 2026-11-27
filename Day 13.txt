@@ -1,0 +1,72 @@
+Day 13
+----------
+Object Oriented Programming:(oop)
+----------------------------
+1. Class & Object: 
+	
+what is the difference between class and objects?
+1. class is a group of elements having common properties and behaviours.
+   object is an individual element in the group of elements having physical properties and physical            	behaviour.
+
+2. class is virtual 
+   object is physical.
+
+3. class is a virtual encapsulation of properties and behaviours.
+   object is a physical encapsulation of the common properties and behaviours.
+
+4. class is generalization
+object is specialization
+
+5. class is a blue print for the object.
+object is an instance of a class.
+
+class syntax:
+-------------
+
+class class_name {
+//properties
+behaviours 
+}
+
+object syntax
+--------------
+class_name obj ref =new class_name();
+
+
+Garbage Collector(GC):
+-------------------
+Garbage collector is to destroy useless object.
+if an object doesn't have any reference. That object is eligible for garbage collector.
+
+what are the various way to make an object eligible for GC?
+----------------------------------------------------------
+
+1. nullifying the reference variable
+2. reassign the reference variable
+3. Objects are created inside method
+4. island isolation
+
+
+the methods for requesting JVM to run GC?
+-------------------------------------------
+once we made an object is eligible for Gc it may not be destroyed immediately by the Gc. whenever JVM Runs Gc only object will be destroyed by the Gc. butt when exactly JVM runs Gc we can't expect it is vendor dependent.
+
+we can request JVM to run garbage collector programmatically. but whether JVM accept our request or not there is no guaranty. But Most of the time JVM will accept our request.
+
+1. By System class
+	
+2. Runtime class
+
+
+
+finalize()
+------------
+to perform cleanup operation
+the finalize() method is a special methods provided by objects class in java
+which can be overridden to perform clean up operations before object is garbage collector.
+
+
+
+
+
+

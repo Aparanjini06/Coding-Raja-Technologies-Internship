@@ -1,0 +1,53 @@
+Day 19
+
+Object class
+
+java.lang.Object class
+-----------------------
+for any java object whether it is predefined or customized the most commonly required methods are encapsulated into a separate class which is nothing but class.
+
+2. as Object class acts as a root or parent or super class for all java classes. by default its method are available to every java class.
+
+Note: if our class doesn't extends any other class then it is the direct child class of object. if our class extends any other class then it is the indirect child class object.
+
+toString() 
+-------------
+
+
+what are the difference between .equals() and == operator
+------------------------------------------------------------
+in the case of .equals() method we can comparison the content
+== operator meant for reference comparison
+
+final modifier with respect to inheritance
+------------------------------------------
+final is a modifier
+applicable for classes methods and variables
+if a class is declared as final we can't extend that class
+if a method is declared as final we can't override that method
+if a variable is declared as final we cant reassign that variable
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

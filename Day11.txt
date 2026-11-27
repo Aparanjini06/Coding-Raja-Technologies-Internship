@@ -1,0 +1,45 @@
+two dimensional array declaration
+int[][] a;
+int [][]a;
+int a[][];
+int []a[];
+int[] []a;
+int[] a[];
+
+three dimensional array declaration
+int [][][]a;
+int[][][] a;
+int a[][][];
+int[] a[][];
+int []a[][];
+
+int[] a,[]b;//invalid
+
+note: if we want to specify the dimension before the variable that rule is applicable only for the test variable. Second variable onward we can't apply in the same declaration
+
+Multi dimensional array declaration :
+------------------------------------
+
+in java multi dimensional array declaration  are implemented as array of arrays approach but not in matrix form. the main advantage of this approach is to improve memory utilization.
+
+int[][] a=new int[2][];
+a[0]=new int[3];
+a[1]=new int[2];
+
+
+initialization:
+----------------
+int[][] a=new int[2][3];
+
+
+largest and smallest of an array
+ascending and descending
+second largest and second smallest of an array
+
+
+     
+                
+        
+        
+        
+        

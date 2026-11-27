@@ -1,0 +1,95 @@
+Day10:
+
+Arrays:
+---------
+Array is an index based fixed number of homogenous data elements
+
+the main advantage of an array is we can represent multiple values in a single line so that readability of the code will be improved.
+
+but the main disadvantage of an array is once we create an array there is no chance in increasing or decreasing the size based on our requirements that is to use arrays concepts compulsory we should know the size
+
+we can resolve the above problems by using collections.
+
+index?
+	index is an integer it is start with 0 and ends with 1
+
+
+array declaration:
+-------------------
+int[] a;  datatype[dimension] variable// recommend to use because name is clearly separated form the type.
+int []a;
+int a[];
+
+at the time of array declaration we cannot specify the size otherwise we will get compile time error.
+ex:  	int[] a;//valid
+	int[5] a;//invalid
+
+Array construction:
+--------------------
+every array in java is an object
+hence we can create by using new operator.
+ex:
+	int[] a=new int[3];
+
+for every array type corresponding classes are available but there classes are part of java language and not available to the programming level
+
+rule1:
+	1. at the time of array creation compulsory we should specify the size otherwise we are getting compile time error.
+		int[] a=new int[10]; //valid
+		int[] a=new int[]; //invalid
+
+	2. it is legal to have array with size 0
+		String names=new String[0];
+	
+	3. we are taking array size with negative int value then we will get a run time exception saying 				"NegativeArraySizeException" 
+		int[] a=new int[-5];//run time error as "NegativeArraySizeException"
+
+	4. the only allowed data types to declare array size are byte, short, int, char if we are using any other type we 		will get compile time error.
+
+	5. the maximum allowed array size in java is maximum value of int size [2147483647]
+
+
+Array initialization:
+---------------------
+	Whenever we are creating an array every element is initialized with its default value automatically.
+		int[] a=new  int[3];
+		sysout[a];[I@
+		sysout[a[0]];
+int[] a={1,2,3,4,5} //array declaration and array initialization
+
+
+length vs length()
+-------------------
+length - it is a final variable by using this variable we can find the length of an array
+length() - it is a final method by using the length() method we can find the string length
+
+
+enhanced for loop
+
+
+Multi dimensional array:
+---------------------------
+
+
+
+
+Assignment
+------
+1. average of an elements
+2. count occurrence element in an array 
+3. sum of odd and even number in an array
+4. print odd and even numbers in an array
+5. odd and even positions sum
+6. to check each and every element in an array are palindrome or not
+
+
+
+
+
+
+
+
+
+
+
+

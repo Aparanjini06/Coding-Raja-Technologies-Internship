@@ -1,0 +1,52 @@
+Day 24:
+-------
+differences between abstract and interfaces
+-------------------------------------------
+1. if we don't know about anything then we should go for interfaces
+   if we know the implementation that is partial implementation then we should go for abstract class
+
+2. inside interface every method is always public and abstract
+   inside abstract class the method need not be a public and abstract
+
+3. inside interface every variable always public, final, static	
+   can have instance variable.
+
+4. inside interface we can't declare constructors.
+   abstract class have constructors.
+
+5. multiple inheritance was supported through interfaces.
+   it supports only single inheritance.
+
+6. must implement all methods inside interface
+   can partially implement
+
+7. we can use implements keyword.
+   extend keyword.
+
+8. object instantiation is not possible in interfaces.
+   object instantiation is not possible in abstract class.
+
+
+what is the difference between interface, abstract class, concrete class?
+-------------------------------------------------------------------------
+if we don't know anything about implementation just we have requirement specifications then we should go for interface.
+
+if we are talking about implementation but not completely(partial implementation) then we should go for abstract class.
+
+if we are talking about implementation completely and ready to provide service then we should go for concrete class.
+
+we can't create object for abstract classes but abstract classes can constructors. what is the need?
+abstract class constructor will be executed whenever we are creating child class objects to perform initialization
+
+
+
+
+
+
+
+
+
+
+
+
+

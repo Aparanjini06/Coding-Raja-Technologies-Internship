@@ -1,0 +1,99 @@
+Day 31
+-------
+Comparable
+==========
+comparable interface present in java.lang package and it consists only one method that is compareTo() method.
+compareTo method analysis
+
+
+return -ve if and only if obj1 has to come before obj2
+
+return +ve if and only if obj1 has to come after obj2
+
+return 0 if obj1 and obj2 are same
+
+Comparator interface
+----------------------
+Comparator interface present in java.util package this interface defines the 2 following methods.
+
+1) public int compare(Object obj1,Object obj2);
+this compare method internally calls the compareTo() method analysis
+
+2) public Boolean equals()
+whenever we are implementing comparator interface we have to provide implementation only for compare() method.
+
+implementing equals() method is optional. because it is already available in Object class through inheritance.
+
+Queue
+------
+1. it was introduced in JDK 1.5 version
+2. it is a direct child interface to collection
+3. it is not index based
+4. it is able to allow duplicate elements
+5. it is able to manage all elements as per prior to processing
+6. it is able to follow FIFO[First in first out], but implementation classes may or may not follow FIFO.
+7. it is able to allow only homogenous elements
+8. it is able to follow natural order
+9. it doesn't allow null values.
+10. it allows only comparable elements. if we want to add comparable elements we must use java.util.comparator
+
+PriorityQueue(C):
+------------------
+1. it is not a legacy collection
+2. it is an implementation class to Queue Interface
+3. it is not index based
+4. it is able to allow duplicate elements
+5. it is able to manage all elements prior to processing as per elements priority
+6. it is able to follow natural sorting order
+7. it is able to allow only Homogenous elements
+8. it doesn't allow null elements
+9. it allows only comparable elements. if we want to add non comparable elements then we must use java.util.comparator.
+10. its internal Data Structure heap array
+11. it is not synchronized
+12. it allows more than one thread at a time to access data
+13. it follows parallel execution
+14. it reduces application execution time
+15. it improves application performance
+16. it does not give guarantee for data consistency.
+17. it is not a thread safe
+
+ArrayDeque
+------------
+1. it is not a legacy collection
+2. it is an implementation class to deque interface
+3. it is not index based.
+4. it is able to follow insertion and deletions at both sides of deque.
+5. it is not following insertion order
+6. it is not following sorting order
+7. it is allowing duplicates
+8. it allows heterogenous elements
+9. it allows directly non comparable elements
+10. it doesn't allow null elements
+11. underlying data structures is resizable array
+12. it is faster than stack and linkedlist
+13. it is suggestible for frequent insertion and deletion
+14. It is not synchronized collection.
+15. It allows more than one thread at a time.
+16. It follows parallel execution over Threads.
+17. It reduces application execution time.
+18. It increases application performance.
+19. It does not give guarantee for data consistency.
+20. It is not a Thread safe resource.
+
+
+
+collection      map
+    add		put
+    add all     put all
+		remove(key)
+		x`
+
+
+
+
+
+
+
+
+
+

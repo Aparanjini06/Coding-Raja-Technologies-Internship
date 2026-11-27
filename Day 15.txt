@@ -1,0 +1,65 @@
+Day 15:
+
+Methods
+--------
+In Java a Method is a block of code or collection of statements that are grouped together to perform an operation. Methods are having the following syntaxes
+
+Syntax:
+--------
+modifier	return-type 	method-name(parameters-list) {
+	method body/ statements;
+return value;
+}
+
+
+ex: public int addition(int a, int b)
+{
+int result=a + b;
+return result;
+}
+
+1. with parameter without return
+2. without parameter without return
+3. with parameter with return
+4. without parameter with return
+
+Recursion:
+----------
+Method called itself is called recursion
+
+syntax:
+-------
+
+return-type method-Name (parameters) {
+	//base case
+	if(condition) {
+		return value;
+	}
+	//recursive call
+	return method-name(parameters);
+}
+
+
+
+
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

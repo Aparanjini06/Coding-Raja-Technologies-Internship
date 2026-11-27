@@ -1,0 +1,282 @@
+Day 29
+=> WRAPPER CLASSES: 
+Wrapper Classes in java (eg. Integer, Double, Float, Boolean,..etc) are used to wrap primitive data type like int, double, float, Boolean into Objects. They are part of java.lang package.
+
+> Common Wrapper Classes:
+byte --> Byte
+short --> Short
+int --> Integer
+long --> Long
+float --> Float
+double --> Double
+char --> Character
+boolean --> Boolean
+
+1. AutoBoxing: is the automatic conversion of a primitive type to its corresponding wrapper class.
+
+2. Auto Unboxing: Unboxing is the automatic conversion of a wrapper class object to its corresponding primitive type.
+ 
+ex: 		int a = 10;
+		Integer x = a; // autoboxing primitive to wrapper class 
+		System.out.println("Primitive value a " + a);
+		System.out.println("Wrapper class Integer x : " + x);
+		Long l = 10000l;
+		long y = l;    // unboxing wrapper to primitive
+		System.out.println("Wrapper class Long value : " + l);
+		System.out.println("Primitive long value " + y);
+
+
+=> COLLECTION FRAMEWORK:
+- Introduction:
+1. An Array is an index based fixed number of homogeneous elements.
+			or
+Array represents a group of elements of the same data type.
+
+The main advantage of an array is we can represent huge number of elements by using a single variable, so that the readability of the code will be improved.
+
+Limitations:
+------------
+1. arrays are fixed in size, once we create an array there is no chance of increasing or decreasing the size based on our requirement hence to use arrays concept compulsory we should know the size in advance which may not possible always.
+
+2. arrays hold only homogeneous data elements.
+
+3. arrays concept is not implemented based on some data structures hence ready-made method support we can't expect. for every requirement we have to write the code explicitly.
+
+To overcome these problems we should go for collection framework.
+
+1. Collections are growable in nature that is based on our requirement we can increase or decrease the size, hence the memory point of view Collections concept is not recommended to use.
+
+2. Collections can hold both homogeneous and heterogeneous elements. 
+
+3. Every collection class is implemented based on some standard data structure, hence for every requirement ready-made method support is available. Being a programmer, we can use these methods directly without writing functionality on our own.
+
+**IQ : What are the differences between Arrays and Collections?
+1. Arrays are fixed size.
+   Collections are growable in nature.
+
+2. Memory point of view arrays are not recommended to use.
+   Memory point of view collections are recommended to use.
+
+3. Performance point of view arrays are recommended to use.
+   Performance point of view collections are not recommended to use. (as each element is treated as Object, there is a need to type cast every object)
+
+4. Arrays can hold only homogeneous datatype elements.
+   Collections can hold both homogeneous and heterogeneous elements.
+
+5. There is no underlying data structure for arrays and hence there is no ready-made method support is available.
+   Every Collection class is implemented based on some standard data structure and hence ready-made method support is available.
+
+6. Arrays can hold both primitives and Object type.
+   Collections can hold only Objects but not primitives.
+
+
+
+=> COLLECTION (Interface):  
+--------------------------
+if we want to represent a group of Objects as a single entity, then we should go for Collection.
+
+=> COLLECTIONS (Class):
+-----------------------
+Collections is an utility class contains static methods to perform operations on Collection Objects.
+
+=> COLLECTION FRAMEWORK (Interface):
+------------------------------------
+the Collection Framework is a undefined architecture in java, that provides interfaces, implementations and algorithms, to store and manipulate groups of Objects efficiently.
+
+
+
+Collection (I)
+---------------
+1. if we want to represent a group of individual Objects into a single entity, then we should go for Collection interface.
+2. It is a root interface for entire collection framework.
+3. This interface defines the most common general methods which can be applicable for any Collection Object.
+
+The following is the list of methods present in Collection Interface:
+1. boolean add(Object o);
+2. boolean addAll(Collection c);
+3. boolean remove(Object o);
+4. boolean removeAll(Object o);
+5. boolean retainAll(Collection c);  
+To remove all objects except those present in c.
+6. void clear();
+7. boolean contains(Object o);
+8. boolean containsAll (Collection c);
+9. boolean isEmpty();
+10. int size();
+11. Object[] toArray();
+12. Iterator iterator();
+
+
+Generics: to provide type security/safety, and to resolve type casting issues.
+
+=> LIST: 
+1. List is an interface provided by Java in JDK 1.2 Version.
+2. List is index based. It is able to store all elements as per indexing.
+3. It allows duplicate elements.
+4. It follows insertion order.
+5. It doesn't follow sorting order.
+6. It allows heterogeneous elements.
+7. It allows any number of null elements.
+8. It is a child interface to collection interface.
+
+List Interface defines the following specific methods:
+1. boolean add(int index, Object o);
+2. boolean addAll(int index, Collection c);
+3. Object get(int index);
+4. Object remove(int index);
+5. Object set(int index, Object new); //to replace
+6. int indexOf(Object o); // returns index of first occurrence of "o"
+7. int lastIndexOf(Object o);
+8. ListIterator listIterator();
+
+
+=> ArrayList (c): // frequent retrieval operations not for insertion and deletion (because of shifting operations during insertion and deletion)
+1. It was introduced in JDK 1.2 Version.
+2. It is not deprecated/legacy collection.
+3. It is an implementation class to List interface.
+4. It is index-based, it allows all elements as per indexing.
+5. It follows iteration order.
+6. It does not follow sorting order.
+7. It allows heterogeneous elements.
+8. It allows duplicate elements.
+9. It allows any number of null elements.
+10. It is not synchronized collection.
+11. It allows more than one thread at a time.
+12. It follows parallel execution over Threads.
+13. It reduces application execution time.
+14. It increases application performance.
+15. It does not give guarantee for data consistency.
+16. It is not a Thread safe resource.
+17. It is suggestable when we want to perform frequent retrieval operations.
+18. It's default capacity is 10 elements.
+19. It's incremental capacity is (currentCapacity * 3/2) + 1.
+20. Its internal data structure is resizable array.
+
+
+
+=> LinkedList :
+1. It was introduced in JDK 1.2 Version.
+2. It is not deprecated/legacy collection.
+3. It is an implementation class to List interface.
+4. It is index-based, it allows all elements as per indexing.
+5. It follows iteration order.
+6. It does not follow sorting order.
+7. It allows heterogeneous elements.
+8. It allows duplicate elements.
+9. It allows any number of null elements.
+10. It is not synchronized collection.
+11. It allows more than one thread at a time.
+12. It follows parallel execution over Threads.
+13. It reduces application execution time.
+14. It increases application performance.
+15. It does not give guarantee for data consistency.
+16. It is not a Thread safe resource.
+17. It is suggestable when we want to perform frequent insertions and deletions operations........
+18. It's default capacity is 10 elements.
+19. It's incremental capacity is (currentCapacity * 3/2) + 1.
+20. Its internal data structure is Double Linked List........
+
+1. public void addFirst(Object obj)
+
+It can be used to add the specified element as First element to the LinkedList.
+
+2. public void addLast(Object obj)
+
+It can be used to add the specified element as Last element.
+
+3. public Object getFirst()
+
+It can be used to get the First element from LinkedList.
+
+4. public Object getlast()
+
+It can be used to get Last Element from LinkedList.
+
+5. public Object removeFirst()
+
+It can be used to remove the first element from the LinkedList.
+
+6. public Object removelast()
+
+It can be used to remove the last element from LinkedList.
+
+
+=> Vector:
+1. It was introduced in JDK 1.0 version.
+2. It is legacy collection.
+3. It is an implementation class to List interface.
+4. It is an index based. It allows all elements as per indexing.
+5. It follows insertion order.
+6. It doesn't follow sorting order.
+7. It allows duplicate elements.
+8. It allows more than one null element.
+9. It allows heterogeneous elements.
+10. It is synchronized collection.
+11. It allows only one thread at a time.
+12. It follows sequential execution over Threads.
+13. It increases application execution time.
+14. It decreases application performance.
+15. It gives guarantee for data consistency.
+16. It is a Thread safe resource.
+17. It is suggestible when we are performing frequent retrieval operations.
+18. Its initial capacity is 10 elements.
+19. Its incremental capacity is currentCapacity * 2;
+20. Its internal data structure is resizable array.
+
+
+What are the differences between ArrayList and Vector?
+
+1. ArrayList is not a legacy collection.
+   Vector is a legacy collection.
+
+2. ArrayList is not a synchronized.
+   Vector is a synchronized collection.
+
+3. It allows multiple threads at a time.
+   It allows only one thread at a time.
+
+4. It follows parallel execution over Threads.
+   It follows sequential execution over Threads.
+
+5. It reduces application execution time.
+   It increases application execution time.
+
+6. It increases application performance.
+   It reduces application performance.
+
+7. It not giving guarantee for data consistency.
+   It gives guarantee for data consistency.
+
+8. It is not a Thread safe.
+   It is a Thread safe.
+
+
+
+=> Stack :
+1. It was introduced in JDK 1.0 version.
+2. It was a legacy collection.
+3. It is sub class of Vector.
+4. to manage elements stack follows LIFO (Last In First Out).
+
+Methods:
+
+1. public void push(Object obj)
+
+It is able to add the specified element to the stack the top most element.
+
+2. public Object pop()
+
+It is able to read and remove the top of the stack.
+
+3. public Object peek():
+
+It is able to read the top of the stack.
+
+4. public int search(Object obj)
+
+It is able to search for the specified element in Stack, if the element exists it value will be returned. If the element does not exist in the Stack then search()
+itian value
+
+
+
+

@@ -1,0 +1,95 @@
+Day 17
+---------
+Encapsulation
+-------------
+
+Encapsulation is the process of wrapping data(variables) and code(methods) together into a single unit is called as an encapsulation.
+
+it is one of the fundamental principal of object oriented programming.
+
+Encapsulation helps in 
+	protecting data from unauthorized access 
+	controlling how data is accessed or modified
+
+sensitive data should not be directly accessible from outside of the class. instead access is provided to public class 
+
+features of encapsulations
+-------------------------
+1. variables are declared as private they cannot be accessed from outside the class. 
+2. Controlled Access: public method such as getters and setters are used to read and update the private data.
+3. better flexibility : the internal implementation of a class can be changed without effecting other parts of the program.
+
+increased maintainability: encapsulation  makes programs easier to manage , debug and modify.
+
+setters:
+--------
+	setter methods are used to update the private fields 
+	
+	while we are writing setter we have to follow some rules
+	---------------------------------------------------------
+	1. method is always public
+	2. method name should be prefixed with set.
+	3. it doesn't return any value return type is always void
+	4. it is always takes the argument
+
+
+getters:
+---------
+	getter methods are used to retrieved data from private fields
+
+	while we are writing getter we have to follow some rules
+	---------------------------------------------------------
+	1. method is always public
+	2. method name should be prefixed with get.
+	3. it always takes the return type 
+	4. it doesn't takes the argument
+
+
+
+
+Inheritance
+------------
+Acquiring the properties from one class to another class is called inheritance.
+				or
+deriving a new class from an already existing class is called inheritance. here the already existing class is called parent class/ base class/ super class/ old class the newly class is called derived class/ sub class/ super class/ new classes
+
+the main advantage of an inheritance is code reusability.
+
+by using extends keyword we can achieve inheritance.
+
+syntax
+------
+class old-class{
+}
+class new-class extends old-class {
+}
+
+example
+---------
+class A {
+}
+class B extends A {
+}
+
+In inheritance
+->by using parent class reference to hold parent class object only parent class specific methods are available
+->by using child class reference to hold child class object we can able to execute both parent class properties and child class properties.
+->by using parent reference to hold child object only the parent class methods will be executed we can't hold child class object reference to parent class object	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 

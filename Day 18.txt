@@ -1,0 +1,75 @@
+Day 18
+------
+
+Polymorphism
+--------------
+poly means many, morphism means forms or structures, if one thing exists more than one form then it is called as polymorphism. the main advantage of polymorphism is flexibility to design applications.
+
+there are two types of polymorphisms
+------------------------------------
+1. compile-time/overloading/early binding/static
+2. runtime/overriding/late binding/dynamic
+
+
+overriding
+-----------
+same name with same parameters.
+	    (or)
+whatever the parent class properties by default available to the child class through inheritance. if the child is not satisfied with parent class method implementation then child is allow to redefine the parent class method in child class is its own way this process is called overriding.
+
+the parent class method is overridden is called overriding method.
+the child class method which is overriding is called overriding method.
+in overriding method resolution is always takes care by the JVM based on runtime Object hence overriding is also considered as runtime polymorphism or dynamic polymorphism or late binding.
+
+this process of overriding method resolution is also know as dynamic method dispatch.
+
+Note: in overriding runtime objects will pay the role reference type is dummy.
+
+what are the differences between overloading and overriding 
+=============================================================
+method overloading is the process of extending existing method functionality up to new function.
+  
+   method overriding is the process of providing replacement for the existed method functionality with some 
+   other new functionality.
+
+2. we can perform method overloading with or without inheritance.
+   
+   we can't perform method overriding without inheritance in overriding inheritance concept is mandatory.
+
+3. In method overloading all methods must have the same name and different parameters list that is different 
+   method signatures
+
+   In method overriding both super class method and subclass method must have the same method prototype.
+
+4. method over hiding is not possible with method overloading 
+
+   method over hiding is possible with method overriding in the case of static methods.
+
+5. We can overload static methods directly
+
+   we can't override static methods
+
+6. we can overload final methods.
+
+   we can't override final methods.
+
+7. constructor overloading is possible
+
+   constructor overriding is not possible
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

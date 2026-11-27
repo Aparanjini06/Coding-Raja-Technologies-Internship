@@ -1,0 +1,81 @@
+Day 32
+-------
+Map(I)
+-------
+1. if we want to represent a group of objects as a key value pairs then we should go for map interface.
+2. Both key and values are Objects only.
+3. duplicate keys are not allowed but values can be duplicated
+4. each key value pair is called as entry interface
+
+map interface is not a child interface of collection and hence we can't apply collection interface methods.
+map interface defines the following specific methods
+--------------------------------------------------------
+1. public Object put(Object key, Object value);
+2. void putall(Map m);
+3. Object get
+4. remove
+5. containsKey
+6. containsValue
+7. isEmpty();
+8. size()
+9. clear()
+10. KeySet()
+11. values(); ->the set of values we get
+12.entrySet();
+
+HashMap
+--------
+1. it is an implementation class to Map interface
+2. it is able to store all elements in the form of key-value pairs
+3. in key-value pairs both key and values are objects only
+4. in HashMap keys must be unique they must not be duplicated and values can be duplicated
+5. it will not follow keys in insertion and soring order
+6. 
+7. it allow heterogenous elements a both the key side and values side
+8. it allows only one null element at keys side. but values are able to allow any number of null elements
+9. It is not synchronized collection.
+10. its internal data structures is HashTable
+11. It allows more than one thread at a time.
+12. It follows parallel execution over Threads.
+13. It reduces application execution time.
+14. It increases application performance.
+15. It does not give guarantee for data consistency.
+16. It is not a Thread safe resource.
+17. It is suggestable when we want to perform frequent search operations
+
+what are the difference between HashMap and LinkedHashMap?
+------------------------------------------------------------
+1. HashMap is not following insertion order
+   LinkedHashMap is following insertion order
+
+2. HashMap has HashTable is internal data structure
+   LinkedHashMap internal data structure is LinkedList + HashTable
+
+
+TreeMap
+--------
+1. it is not a legacy map
+2. it is a direct implementation class to NavigableMap. where NavigableMap is the Child interface of sortedMap. where sortedMap is the child interface to map interface. due to this inheritance architecture . TreeMap must implement all methods of Navigable map, sortedMap and map
+3. it is able to manage all elements in the form of key value pairs where both keys and values are object
+4. in key-value pairs keys must be unique, keys must not be duplicate. but values may be duplicated.
+5. TreeMap doesn't follow Insertion Order
+6. TreeMap is able to follow sorting order
+7. Treemap is able to allow homogeneous elements at the keys side but it allows heterogenous elements at the values side
+8. TreeMap is not allowing null at the key side, but it allows any number of null elements at values side
+9. it is able to allow Only comparable elements at the key side, any type of elements are allowed at values side, if we want to add non-comparable elements to TreeMap at keys side then we will use java.util.Comparator
+10. it internal data Structure is Red-Black Tree
+11. It is not synchronized collection.
+12. It allows more than one thread at a time to access data
+13. It follows parallel execution over Threads.
+14. It reduces application execution time.
+15. It increases application performance.
+16. It does not give guarantee for data consistency.
+17. It is not a Thread safe resource.
+
+TreeMap t=new TreeMap();
+TreeMap t=new TreeMap(new MyComparator());
+	
+
+
+
+

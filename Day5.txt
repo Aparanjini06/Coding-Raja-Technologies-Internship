@@ -1,0 +1,48 @@
+Day5
+
+Operators:
+--------------
+operator is a symbol that represents a specific operation on one or more operands.
+eg : a + b;
+operand operator operand
+
+int the above a and b are operands
+
+java supports different types of operators
+
+1. Arithmetic operators:
+	+,-,*,/,%
+2. String concatenation operator (+)
+	In java + is overloaded operator because sometimes it acts as addition operator and 
+	sometimes it act as String concatenation operator
+
+	if both operands are numeric values perform addition
+	if at least one operand are string act as String concatenation
+
+3. Relational Operators
+	>,>=,<=,<,==,!=
+	return type is always give Boolean value
+4. Bitwise Operators
+	it applied for both conditions and numeric
+	and(&) : both are true return true
+	or(|) : both are false return false
+	xor(^) : both are different return true
+5. Logical Operators 
+	only applied for conditions
+	logical And(&&) - both are true return true
+	logical or(||) - both are false return false
+	logical not(!)  - true is false, false is true
+	
+6. Assignment Operators
+	+=,-=,/=,*=,%=
+7. Unary Operator
+	increment
+	pre-increment		post increment
+	   ++a;			   a++;
+
+	decrement 
+	pre decrement 		post decrement
+	   --a;     		   a--;
+8. Ternary operator
+
+	

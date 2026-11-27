@@ -1,0 +1,71 @@
+Day 26
+-------
+Custom Exceptions or User defined Exceptions
+----------------------------------------------
+
+Multithreading
+-----------------
+
+Definition:
+-----------
+A thread is a smallest unit of execution with in a process. think of it as a light weight sub process that can run concurrently with other thread within the same program.
+Thread share the same memory space and resources of their parent process but can execute independently.
+
+
+In java, a thread is a 
+an independent path of execution within a program.
+a lightweight process that shares memory with other threads.
+managed by the JVM(java virtual machine).
+capable of running concurrently with other threads.
+
+
+*difference between thread and process
+--------------------------------------
+1. independent program in execution
+   lightweight subunit of a process
+
+2. it requires separate memory space
+   it requires shared memory space
+
+3. Process creation cost is high(expensive)
+   Thread cost creation is low(lightweight)
+
+4. process is completely independent
+   thread is dependent on parent process
+
+5. process communication is complex(IPC is required)
+   thread communication is simple(it has shared memory)
+
+ 
+Multi Tasking
+--------------
+
+executing several tasks simultaneously is called multitasking.
+there are two types of multitasking
+1. process based multitasking
+------------------------------
+executing several tasks simultaneously where each task is a separate independent process such type of multitasking is called as process based multitasking.
+
+ex: while typing a java program in the editor we can able to listen mp3 songs at the same time we can able to download file from the net
+all these tasks are independent of each other executing simultaneously and hence it is process based multitasking
+
+these type of multitasking is best suitable for OS level
+
+2. thread based multitasking
+-----------------------------
+executing several tasks simultaneously where each task is a separate independent part of the same program is called as thread based multitasking
+
+these type of multitasking best suitable for programmatic level.
+
+
+
+
+
+
+
+
+
+
+
+
+

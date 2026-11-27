@@ -1,0 +1,60 @@
+Day7
+
+Flow controls / Control Statements
+
+1. Conditional Statements
+	if
+		the condition was true if statement will be executed.
+		syntax
+		---------
+		if(condition) 
+		{
+		}
+	if-else
+		condition was true if block will be executed condition false else will be executed.
+		syntax
+		------
+		if(condition) {}
+		else {}
+
+	else-if-ladder
+		if(condition){}
+		elseif (condition) {}
+		elseif(condition) {}
+		else{}
+
+		or
+	recommended
+
+		if (condition) 
+		else {
+			if(condition)
+			else{
+				if(condition)
+				else{}}}
+	switch Statements
+
+		if several options are available then we should go for switch
+		syntax
+		------
+		switch(ch)
+		case 1:
+			action 1;
+			break;
+		case n:
+			action n;
+			break;
+		default:
+
+2. Looping Statements
+	while-loop
+	do-while
+	for-loop
+	enhanced for-loop
+	
+3. Jumping Statements
+	break 
+	continue
+
+
+

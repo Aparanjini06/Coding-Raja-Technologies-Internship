@@ -1,0 +1,158 @@
+Day 34
+-------
+Consumer
+--------
+1. consumer takes input but returns nothing(void).
+2. used when you want to perform action like (printing or updating)
+3. present in java.util.function package
+4. void accept(T t)
+
+Suppliers
+---------
+supplier doesn't take any input but returns an output
+used when you need to supply data,like random numbers dates otp..etc..
+present in java.util.function package
+get()
+
+
+BiPredicate
+------------
+Bipredicate is just like predicate
+but it takes two inputs instead of one
+return a Boolean value
+present in java.util.function package
+BiPredicate
+
+
+Assertions 
+----------
+Assertions in java are used to test assumptions or conditions during program execution.
+they hep developers detect bugs by checking whether a condition is true
+
+if the condition is true then the program continues normally
+if the condition is false java throws an assertion error
+
+types of assert statements
+--------------------------
+there are 2 types of assert statements
+1. simple version
+-----------------
+syntax:
+-------
+assert(b);->b should be a Boolean type.
+
+2. Augmented version
+by using Augmented version we can argue some extra information with the assertion error
+syntax:
+assert(b):e;
+
+
+Optional Classes
+-----------------
+the optional class in java is a container class available in the java.util.package. it is mainly used to handle values that may or may
+not be present. and it helps avoid NullPointerException. Before Optional developers often used many null values checks to prevent 
+errors, but optional classes provide a clear and safer way to represent missing values.
+
+Java Stream(util)
+------------------
+in java 1.8 the streams API was introduced to process objects from collections like (list, set)efficiently
+
+A stream is a sequence of objects that supports various methods to perform aggregate operations(filtering, mapping and reducing)
+
+it allows function style operations on collections of elements
+
+purpose of streams
+------------------
+Before Java 8, Developers used loops like for or for-each to process collection of data.
+
+streams simplifying by letting to express "what to do", not how to do it improve code
+readability and maintainability
+
+difference between util streams and io streams
+-----------------------------------------------
+
+1. util streams used for processing objects from collections
+   used for input/output operations
+
+2. works with objects
+   work with binary or character data
+
+3. present in java.util.stream
+   present in java.io package
+
+4. it is meant for functional data processing
+   it is meant for file reading/wirting
+
+5. it is mainly focus on works in-memory (on data in collections)
+   it is mainly focus on works with files, sockets, or other i/o sources
+
+
+what are the difference between Collection and streams
+--------------------------------------------------------
+1. to store group of objects
+   to process a group of objects
+
+3. store elements in memory
+   doesn't store elements pi it proves data from the source
+
+3. can be traversed for multiple times
+   can be traversed only once
+
+4. can add or remove elements
+   cannot modify data in stream
+
+5. it is a eager evaluation(data exists before use)
+   it is a last evaluation(data processed only when needed)
+
+
+creating a stream
+------------------
+every collection like a list, set etc.., can create a stream using stream() method
+Stream is a default method added to the collection interface in java 1.8
+
+Stream s=c.stram();
+phases of stream processing
+
+stream operations are typically divided into two phases
+1. configuration phase
+-----------------------
+used to configure or prepare the data for processing
+doesn't produce the final result immediately
+operations return another stream objects
+
+filter()
+---------
+
+used to filter elements from a collection based on a Boolean condition
+
+syntax:
+--------
+Stream <t> filter<Predicate<T >Predicate);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

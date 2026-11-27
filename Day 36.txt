@@ -1,0 +1,43 @@
+Day 36
+--------
+Transient Modifier
+------------------
+1. Transient is a modifier applicable for variables but not for classes and methods
+2. while serialization if we don't want to serialize the value of a particular variable to meet 
+   security constraints then we should declare that variable with transient modifier
+3. During the Serialization JVM ignores the value of that transient variable and saves the default
+   value that is transient means "not to Serialize"
+
+1. File
+2. FileWriter
+3. FileReader
+4. BufferWriter
+5. PrintWriter
+6. BufferReader
+
+
+Anonymous Classes:
+-------------------
+sometimes we define a class without name such type of classes are called as anonymous classes
+anonymous classes are mainly used for when you need to override a method only once and do not want to create a separate class
+
+Popcorn p=new Popcorn();
+Popcorn p=new Popcorn(){
+};-->Anonymous class 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 

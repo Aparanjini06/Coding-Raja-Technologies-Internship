@@ -1,0 +1,130 @@
+Day-3:
+
+Type casting:
+-------------
+	type:
+		implicit type casting
+		explicit type casting
+converting one data type into another data type
+
+	data type casting
+	object type casting
+
+implicit type casting:
+---------------------
+-converting lower data type into higher data type
+-there is no loss of information
+-compiler is responsible to perform this type casting
+-it is also called as upcasting/widening
+
+
+explicit type casting:
+---------------------
+-converting higher data type into lower data type
+-there is loss of information
+-programmer is responsible to perform this type casting
+-it is also called as down-casting /narrowing
+
+Assignment questions:
+---------------------
+1. convert Celsius to Fahrenheit - implicit
+	formula - Celsius * 9 / 5 + 32
+2. convert Fahrenheit to Celsius - Explicit
+	formula - ((Fahrenheit - 32) * 5 /9)
+3. A school management system calculate a student's average score across three tests. The scores are stored as integers, but the average is computed as a decimal (floating-point value). For display purpose, the average is also shown as a whole number by rounding down.
+4. A grocery store application calculates the total bill by multiplying the price of an item (which is a double) with the quantity purchased(int). After calculating the total, the application rounds the result to the nearest lower whole number for display.
+
+
+
+
+variables
+----------
+
+in java variables are used to store data values that can be manipulated and accessed within a program.
+
+variable declaration(syntax):
+-------------------------------
+datatype variable-name;
+ex: int marks;
+
+variable initialization (syntax):
+-------------------------------
+variable-name=value;
+ex : marks=100;
+
+variable declaration and initialization (Syntax):
+-------------------------------------------------
+datatype variable-name =value;
+
+
+types:
+---------
+division 1
+-----------
+1. primitive variable
+----------------------
+it can be used to represent primitive values
+
+2. reference variable
+---------------------
+it is used to object refer
+
+class-name objref = new class-name()
+Student s=new Student();
+
+object are stored in heap
+objref is stored in stack
+
+division 2
+-----------
+
+1.instance variable
+	object and object is differ
+	instance is called after object is created
+	default values provide by jvm
+	it is stored in heap
+it created in inside the class and outside the method
+2.stack variable
+	stored in method area
+	default values provide by jvm
+
+3. local variable
+	no default values provide by jvm
+	in stack memory
+
+
+
+
+Scanner classes
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,40 @@
+Day 21
+
+Importance of SCP(string constant pool)
+----------------------------------------
+
+In our program if any String object is required to be used repeatedly then it is not recommended to create multiple objects with the same content; it reduces performance of the system and affects memory utilization.
+
+We can create only one copy and we can reuse the same object for every requirement. This approach improves performance and memory utilization. We can achieve this by using "scp".
+
+In SCP several references pointing to the same object the main disadvantage in this approach is by using one reference if we are performing any change the remaining references will be impacted. To overcome this problem sun people implemented immutability concept for String objects.
+
+According to this once we create a String object we can't perform any changes in the existing object if we are trying to perform any changes with those changes a new String object will be created hence immutability is the main disadvantage of scp.
+
+
+what is the difference between string and StringBuilder?
+
+why does SCP concepts is applicable for strings but not for the String Buffer?
+As String object is the most commonly used object sun people provided a specially designed memory area like SCP to improve memory utilization and performance.
+
+But StringBuffer object is not a commonly used object hence specially designed memory area is not at all required
+
+StringBuilder  String Buffer  Strings
+
+interning of Strings
+----------------------
+by using heap object reference if you want to get a corresponding SCP object then we should go for intern() method.
+
+
+StringBuffer
+------------
+StringBuffer is a class in java used to create mutable strings, meaning the content can be modified after object is created.
+
+
+
+1. remove duplicates from a string
+2. print duplicates from a string
+3. print vowels and consonants in a string
+4. vowels and consonants count in a given string
+5. count occurrence of a character in a given string
+6. count occurrences of a each character in a given string

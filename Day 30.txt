@@ -1,0 +1,162 @@
+Day 30:
+----------
+CURSORS
+============================
+If we want to get objects one by one from the collection then we should go for cursors.
+There are 3 types such as:
+1. Enumeration 
+----------------
+	i. we can use Enumeration to get Objects one by one from the legacy collection objects.
+	ii. we can create enumeration object by using elements() method.
+public Enumeration elements();
+
+Enumeration e = v.elements();
+using vector object.
+
+Enumeration interface defines the following two methods.
+i. public Boolean hasMoreElements();
+ii.  public Object nextElement();
+
+ex:     public static void main(String[] args) {
+	Vector<Integer> v = new Vector<>();
+	for(int i=0;i<=10;i++) {
+		v.add(i);
+	}
+	System.out.println(v);
+	Enumeration<Integer> e = v.elements();
+	while(e.hasMoreElements()) {
+		System.out.println(e.nextElement());
+	}
+
+Limitations:
+1. we can apply enumeration concept only for legacy classe s(only applied for stack and vector) and it is not universal cursor.
+2. By using enumeration we can get only read accesses and we can't perform remove operation.
+To overcome these limitations sun people introduces the Iterator concept in 1.2v.
+
+
+2. Iterator
+-----------------
+i.   we can use Iterator to get Objects one by one from any collection object.
+ii.  we can apply the iterator concept for any collection object and it is a universal cursor.
+iii. while iterating the objects by using iterator we can perform both read and remove operations.
+
+we can get an Iterator object by iterator, we can perform both read and remove operations.
+
+public Iterator iterator()
+Iterator itr = c.iterator();
+
+Iterator interface defines the following 3 methods:
+public Boolean hasNext();
+public Object next();
+public void remove();
+
+Limitations:
+i.  Both enumeration and iterator are single direction cursors only. That is, we can always move only in the forward direction. We can't move in the backward direction.
+ii. While iterating by iterator we can perform only read and remove operations we can't perform replacement and addition of new Objects.
+To overcome these limitations, sun people introduced the ListIterator.
+
+
+3. ListIterator
+-------------------
+i.   ListIterator is the child interface of Iterator.
+ii.  By using ListIterator we can move either forward direction or to the backward direction. That is, it is a bi-directional cursor.
+iii. While Iterating by ListIterator, we can perform replacement and addition of new Objects in addition to read and remove operation.
+
+By using the ListIterator method, we can create a ListIterator Object.
+public ListIterator listiterator();
+ListIterator itr = l.listLIterator();
+here L is any List Object
+
+ListInterface defines the following 9 methods:
+----------------------------------------------
+1. public Boolean hasNext();
+2. public Object next(); --> forward
+3. public int nextIndex();
+4. public Boolean hasPrevious();
+5. public Object previous();
+6. public int previousIndex();
+7. public void remove();
+8. public void set(Object new);
+9. public void add(Object new);
+
+
+
+SET (Interface)
+===============
+1. It was introduced in JDK 1.2 Version.
+2. It is not index-based. It is able to manage all elements as per their hashCode values.
+3. It doesn't follow insertion order.
+NOTE: LinkedHashSet is able to follow Insertion Order.
+4. It doesn't follow sorting order.
+NOTE: SortedSet, NavigableSet, TreeSet are following sorting order.
+5. It allows Heterogeneous elements.
+NOTE: SortedSet, NavigableSet, TreeSet are allowing only Homogeneous elements.
+6. It doesn't allow duplicate elements.
+7. It allows only one null element.
+NOTE: SortedSet, NavigableSet, TreeSet are not allowing even single null element.
+
+NOTE: SetInterface is not having new Methods, it is having all methods which are declared in Collection Interface.
+
+HashSet
+----------
+1. It was introduced in JDK 1.2 version.
+2. It is not a legacy collection.
+3. It is an implementation class to Set Interface.
+4. It is not index-based. It is able to manage all the elements on the basis of hashcode values.
+5. It doesn't follow insertion order.
+6. It doesn't follow sorting order.
+7. It allows heterogeneous elements.
+8. It allows only one null element.
+9. It doesn't allow duplicate elements.
+10. The default initial capacity in HashSet is 16 elements.
+11. The default fill ratio/Load factor for HashSet is 75%. That is, when HashSet is filled upto 75% the HashSet will increase its capacity automatically.
+12. HashSet has a HashTable is an internal Data Structure.
+13. HashSet is suggestable for frequent search operations.
+14. It is not a synchronized collection.
+15. It allows more than one thread at a time to access data.
+16. It follows parallel execution of threads.
+17. It reduces application execution time.
+18. It increases application performance.
+19. It is not giving guarantee for data consistency.
+20. It is not Thread Safe.
+
+
+=> What are the differences between HashSet and LinkedHashSet
+==================================================================
+1. HashSet doesn't follow insertion order.
+   LinkedHashSet follows insertion order.
+
+2. HashSet internal Data Structure is HashTable.
+   LinkedHashSet internal Data Structure is LinkedList + HashTable.
+
+
+TreeSet (c)
+----------------------
+1. It is not a legacy collection.
+2. It is a direct implementation class to NavigableSet. NavigableSet is a child interface to SortedSet, SortedSet is a child interface to Set interface. Due to this inheritance architecture, TreeSet must provide the implementations for all methods of Collection, Set, SortedSet and NavigableSet Interface.
+3. It is not index-based.
+4. It is not following insertion order.
+5. It is following sorting order.
+6. It allows only homogeneous elements. If we add heterogeneous elements then JVM will raise an exception like java.lang.ClassCastException.
+7. It doesn't allow duplicate elements.
+8. It doesn't allow null elements. If we add null elements to the TreeSet then JVM will raise an exception like NullPointerException. 
+9. **It allows only comparable elements. That is, elements which implement java.lang.comparable interface, if we add non comparable elements then JVM will raise an exception like java.lang.ClassCastException. In this context, if we want to avoid class cast exception, then we have to use java.util.comparator.
+10. Its internal Data Structure is Balanced Tree.
+11. It is not a synchronized collection.
+12. It allows more than one thread at a time to access data.
+13. It follows parallel execution of threads.
+14. It reduces application execution time.
+15. It increases application performance.
+16. It is not giving guarantee for data consistency.
+17. It is not Thread Safe.
+
+
+Constructors
+==============
+TreeSet t = new TreeSet()
+It follows default sorting order.
+TreeSet t = new TreeSet(Comparator c)
+It follows Custom Sorting Order.
+
+
+

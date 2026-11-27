@@ -1,0 +1,117 @@
+java installation
+------------
+java downloads -> Oracle -> download version(21,11,17) -> windows -> x64 installer -> 
+
+next-> close
+
+
+java -version
+javac
+
+
+
+identifiers
+------------
+A name in java - class name, method name, variable name, label name
+
+rules:
+------
+1. a-z, A-Z, 0-9, $, _
+2. don't declare identifier with digits 
+	example - 123Aparanji 
+
+3. spaces are not allowed to declare in identifier
+4. we can't declare keywords to define identifiers
+5. the maximum length to declare identifiers are up to 15 char.
+6 . identifiers are case sensitive
+
+
+Keywords:
+----------
+53 keywords
+
+primitive datatypes:
+--------------------
+							data types
+							    |
+			---------------------------------------------------------------------------
+			|									   |
+		Non Numeric Type 							    Numeric Type
+			|									    |
+		-----------------						---------------------------------------
+	        |		 |						|		   		       |
+	     Boolean  		char				Integer(int, byte, long, Short)	     Floating(float, decimal)
+
+
+literals
+--------
+any constant values can be assigned to a variable is called as literal
+
+example: 
+	int marks=20;  
+		here int is called data type
+		marks- identifier/variable
+		20 - value/constant/literal
+
+numeric literals
+------------------
+binary form : allowed values are 0 and 1 
+the value should be prefixed with 0b;  -  0b10
+
+decimal form : allowed values are 0-9  - 6723
+
+octal form :allowed values are 0-7 prefixed with 0 - 010
+
+hexa decimal form : allowed values are 0 to 9 and a-f prefixed with 0x - 0x10
+
+
+
+Structure:-
+	package name
+	import statements
+	class name
+
+name conventions
+
+
+
+
+Jvm run the main method
+
+public class HelloWorld{
+	public static void main(String[] args){
+		System.out.println("Hello World");
+	}
+}
+
+public - anyone can access
+static - execute without object create
+main - no return type
+
+compilation - javac classname.java
+to run - java classname
+single line comments -//
+multi line comments - /*  */	
+
+
+
+										
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,59 @@
+Day 16
+-------
+Method Overloading 
+-------------------
+Method overloading in java allows defining multiple methods in the same class with the same method
+name but with different parameter lists(different number of parameters) is called method overloading.
+its supports compile time polymorphism, where java automatically decides which method to execute based on the arguments passed during the method call. the return type alone cannot differentiate overloaded methods.
+important rules
+---------------
+1. Methods should have the same name.
+2. parameters must differ in number or data type.
+3. Return type alone cannot achieve overloading.
+4. supports compile time polymorphism.
+5. Java selects the appropriate method based on the arguments passed.
+   improves code readability and reusability.
+
+automatic promotion in overloading:
+------------------------------------
+in overloading if the compiler is unable to find the method with exact match we wont get any compile time error immediately.
+first compiler promotes the argument to the next level. and checks whether the matched method is available or not. if it is available then the method will be considered. if it is not available then the compiler promotes the argument once again to the next level. this process will be continued until, all possible promotes still if the matched method is not available then we will get compile time error. this process is called automatic promotion in overloading
+
+what are the difference between constructor and method
+------------------------------------------------------
+1. In a java method is a set of instructions representing particular action of an entity.
+   Constructor is a java feature, it can be used to provide initialization of an object.
+
+2. In java we must provide return type methods.
+   in java we must not provide return type to the constructors.
+
+3. In java methods are able to allow the accesses modifiers like static, final, abstract.
+   java constructors are not allowing the modifiers like static, final, abstract.. etc it allows         
+   only public. private, protected, default.
+
+4. In general methods will be executed when we access the methods, if we are not accessing the 
+   methods then JVM will not execute the method.
+   in java applications constructors will be executed automatically as the part of object creation.
+
+5. in java applications we can access methods at any part of the program and JVM will execute that 
+   methods as the part of method call.
+   in java applications constructor will be executed automatically as the part of object creation.
+   not before creating objects and after creating objects.
+
+6. in java applications it is not mandatory to provide the same class name as method name, method 
+   names maybe or may not be same as the respective class name.
+   in java applications it is mandatory to provide the same class name as the constructor name.
+
+7. Method overloading and method overriding is possible in java
+   Constructor overloading is possible but overriding of constructors are not possible. 
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,22 @@
+Day 12
+
+Pattern programming
+-------------------
+
+assignment questions
+-------------------------
+1. right angle triangle
+
+
+2. 1
+   121
+   12321
+3. left angle triangle
+4. diamond pattern 
+	1
+       2 3
+      4 5 6
+
+
+
+

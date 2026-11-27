@@ -1,0 +1,70 @@
+1. implementing servlet interface
+---------------------------------
+init();
+service();
+getServletConfig();
+getServletInfo();
+detsroY();
+
+importance of service
+----------------------
+public void service(ServletRequest req, ServletResponse response) throws ServletException, IOException;
+response.setContentType("text/html");
+
+
+
+2. extending GenericServlet
+3. extends HttpServlet
+
+
+
+1. ServletConfig is an object, it will manage all the configuration details of a particular
+   servlet, where the configuration details include the logical name of the servlet, initialization
+   parameters and so on.
+
+   ServletContext is an object, it will manage all the context details of a particular web
+   application, where the context details include logical name of web application and context
+   parameters and so on.
+
+2. ServletConfig is an object, it will provide the complete view of a particular servlet.
+
+   ServletContext is an object, it will provide the complete view of a particular web application.
+
+3. The ServletConfig object will be prepared by the container immediately after servlet
+   instantiation and just before calling init(_) method in servlet initialization.
+
+   The ServletContext object will be prepared by the container the moment when we start the
+   server i.e. the time when we deploy the web application.
+
+4. The ServletConfig object will be destroyed by the container just before servlet de
+   instantiation.
+
+   The ServletContext object will be destroyed by the container when we shutdown the server i.e.
+   the time when we un deploy the web application.
+
+5. Due to the above reasons, the life of ServletConfig object is almost all the life of the
+   respective servlet object.
+
+   The life of ServletContext object is almost all the life of the respective web application.
+
+6. If we declare any data in ServletConfig object then that data will be shared up to respective
+   servlet.
+
+   If we declare any data in ServletContext object then that data will be shared to all the no. of
+   resources which are available in the present web application.
+
+7. Due to the above reason, ServletConfig object will provide less shareability where as
+   ServletContext object will provide more shareability.
+
+8. In web applications, container will prepare ServletConfig object when it receives the
+   request from client only except in load-on-startup case.
+
+   In web applications, container will prepare ServletContext object irrespective of getting request
+   from client.
+
+9. In web applications, ServletConfig object will allow only parameters data but
+   ServletContext object will allow both parameters and attributes data.
+
+10. Due to the above reason, ServletConfig object will allow only Static Inclusion of data
+    where as ServletContext object will allow both Static Inclusion and Dynamic Inclusion
+    of data.

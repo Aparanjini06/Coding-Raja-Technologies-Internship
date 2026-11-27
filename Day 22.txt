@@ -1,0 +1,65 @@
+Day 22
+-------
+
+Packages:
+---------
+a package is a group of similar classes, interfaces and sub packages.
+
+package is java can be categorized in two forms.
+
+built-in packages.
+user defined packages.
+
+package advantages:
+-------------------
+java package is used to categorized the classes and interfaces so that they can be easily maintained.
+java package provides access protection.
+java package removes naming collisions.
+
+syntax for package
+------------------
+package package-name;
+
+Date and Time API(Joda-API)
+----------------------------
+until java 1.7 version the classes present in java.util package to handle date and time(like Date, Calendar, Time zone ...etc)
+are not up to the mark w.r.t convenience and performance.
+
+To overcome the above problem in java 1.8 version oracle people introduced JODA-Time API.
+This API was Developed by joda.org and available in the java package java.time package.
+ 
+Modifiers Related to packages
+-----------------------------
+1. default(package-private)
+---------------------------
+what is it?
+----------
+when no accesses modifier is specified the class, method or fields has default accesses
+Accessible only with in the same package
+not accessible from classes in other package 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

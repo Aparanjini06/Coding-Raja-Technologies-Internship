@@ -1,0 +1,79 @@
+Day 4
+
+Scanner classes:
+------------------
+console I/o
+input : program obtain values to a variable during the runtime from user
+
+steps
+1. create scanner classes Object
+	Scanner sc =new Scanner(System.in);
+2. import statements 
+	import java.util.Scanner;
+3. apply the methods 
+	sc.next() ------> to read words 
+	sc.nextLine() -------> to read strings
+	sc.nextInt() ----------> to read integer values
+	sc.nextFloat() --------> to read float values
+	sc.nextDouble() -------> to read decimal values
+	sc.next().charAt(0) -------> to read characters
+Limitation of scanner:
+
+
+
+
+JVM, JDK, JRE
+--------------
+java virtual machine(JVM) : it load the .class file after compilation
+	the engine executes java bytecode(.class)
+	platform specific : windows JVM != Linux JVM != MacOS JVM
+	responsibilities : loads byte code into memory
+	   		   verifies byte code for security
+			   executes instructions
+	 		   manage memory (garbage collection)
+			   handle exceptions
+ 
+java runtime environment(JRE) : JVM +libraries
+	everything need to run java applications
+	platform specific : JVM + libraries
+	contains : JVM(execution engine)
+		   java.util package
+		   java.io package
+		    
+
+	
+java Development Kit(JDK) : JRE + development tools (complier, debugging)
+	platform dependent
+	everything need to develop java applications.
+	formula = JRE + development tools
+	contains: JRE (to run programs)
+		  javac(compiler)
+	    	  java(launcher)
+		  Javadoc(documentation tool)
+		  jar
+		  jdb(debugger)
+
+
+ctrl +shift +f --->indentation
+sysout ctrl+ space 
+ctrl +f11 -->output
+ctrl+shift +o ---->import libraries
+
+
+
+Assignment:
+1. compound interest
+2. Area of circle
+3. simple interest and compound interest time in months
+
+
+
+
+
+
+
+
+
+
+
+

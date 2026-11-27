@@ -1,0 +1,82 @@
+Day 28
+
+=> SYNCHRONIZATION: 
+1. Synchronization is a keyword applicable for methods and blocks but not classes and variables.
+2. If a method or block is declared as synchronized, then at a time only one Thread is allowed to execute a method or block on the given Object.
+3. The main advantage of Synchronized keyword is: to resolve data inconsistency problems. 
+4. The main disadvantage of Synchronized keyword is waiting time of a Thread and effects performance of the system.
+5. Hence if there is no specific requirement then never recommend to user synchronized keyword.
+6. Internally, Synchronization concept is implemented by using lock concept.
+7. Every object in java has a unique lock. Whenever we are using synchronized keyword then lock concept will be involved.
+8. If a Thread want to execute any synchronized method on the given object 1st it has to set the lock of that object. Once a Thread got the lock of that object then its allows to execute any Synchronized method on that Object. If the synchronized method execution completes then automatically Thread release the Lock.
+9. While a Thread executing any synchronized method the remaining threads are not allow to execute any synchronized method on that object simultaneously, but remaining threads are allowed to execute non-synchronized method simultaneously. [Lock concept is implemented based on object but not based on method.]
+
+
+=> SYNCHRONIZED BLOCK: A synchronized block allows you to synchronize a specific section of code rather than an entire method providing more granular control over synchronization.
+
+SYNTAX:
+synchronized(lock Object){
+}
+
+-> Advantages of synchronized blocks:
+1. Granular control : synchronize only necessary code sections.
+2. Performance : smaller critical sections mean less contention.
+3. Flexibility : can synchronize on different objects.
+4. Reduced Blocking : these blocks for shorter periods.
+
+=> DEADLOCK: if 2 threads are waiting for each other (without end) such type of situation is called deadlock.
+
+=> Daemon Threads: the threads which are executing in the background are called Daemon Threads.
+The Main Objective of Daemon Threads is to provide support for non-Daemon Threads, like a Main Thread.
+
+=> Thread Lifecycle: 
+1. Once we create a Thread Object, then the thread is said to be in new state or born state.
+2. Once we call start() method then the Thread will be entered into ready state or runnable state.
+3. If Thread scheduler allocated CPU then that Thread will enter into running state.
+4. If run() method completed then the Thread will be entered into dead state.
+
+=> Inter Thread Communication: The process of communication between more than one Thread is called as "Inter Thread Communication".
+
+for Thread Inter Communication, we have the following method:
+wait(), notify(), notifyAll();
+
+When any Thread is in waiting state then notify() method can be used to give a notification to the thread which is available in waiting state.
+and notifyAll() method can be used to give notification to all Threads presenting waiting state.
+
+=> DEADLOCK VS STARVATION:
+A long waiting of a Thread which never ends is called deadlock.
+Thread which ends at a certain A long wait for certain point is called starvation,
+A low priority Thread has to wait until completing all high priority Threads.
+This long waiting of Thread which ends at a certain point is called starvation.
+
+How to kill a Thread in the middle of the line? 
+We can call the stop() method to stop a Thread in the middle then it will entered into dead state immediately.
+
+public final void stop();
+stop() method has been deprecated and hence not recommended.
+
+suspend and resume methods:
+A Thread can suspend another Thread by using suspend() method then that Thread will be paused temporarily.
+A Thread can resume a suspended Thread by using resume() method then suspended Thread will continue its execution.
+
+public final void resume(); public final void suspend();
+
+Both methods are deprecated and not recommended to use.
+
+RACE condition:
+Executing multiple Threads simultaneously and causing data inconsistency problems is nothing but Race condition
+We can resolve race conditions by using synchronized keywords.
+
+GreenThread:
+Java multiThreading concept is implemented by using the following 2 methods:
+GreenThread Model
+Native OS Model
+
+GreenThread Model
+The threads which are managed completely by JVM without taking support for underlying OS, such types of threads are called Green Threads.
+
+Native OS Model
+The Threads which are managed with the help of the underlying OS are called Native Threads.
+
+Windows based OS provide support for Native OS Model
+Very few OS like SunSolaries provide support for GreenThread Model

@@ -1,0 +1,110 @@
+Day 20
+--------
+Abstract Modifier
+-------------------
+abstract is a modifier applicable for classes and methods but not for variables.
+
+
+Abstract Methods
+------------------
+even though we don't have implementation still we can declare a method with abstract modifier.
+
+that is abstract methods have only declarations but not implementation. 
+
+hence abstract method declaration should ends with semicolon(;)
+
+The main advantage of abstract methods is by declaring abstract method in parent class we can provide guide lines to the child class 
+such that which methods they should compulsory implement.
+
+Note: Abstract methods never talks about implementation.
+ 
+
+Abstract class
+---------------
+for any java class if we are not allow to create object such type of class we have to declare with abstract modifier.
+that is for abstract class instantiation is not possible.
+
+
+difference between abstract class and abstract method
+-----------------------------------------------------
+if a class contains at least one abstract method then the corresponding class should be declared with abstract modifier.
+because implementation is not complete hence we can't create object of the class.
+
+even though class doesn't contain any abstract methods still we can declare that class is abstract.
+that is an abstract class can have zero or no. of abstract methods also
+
+
+Strings
+-------
+what is String?
+-----------------
+String is a group of characters it can be represented in double quotes(" "), space is also considered as character in strings.
+
+Creating a strings
+-------------------
+type-1 
+	we can declare string type variables and directly initialize it with characters
+	ex:
+	---
+		String s1="Hello world";
+
+type-2
+	we can create string class object using a new operator and store a group of characters	
+	ex:
+	----
+		String s2= new String("malli");
+
+type-3
+	we can convert character type array into string object by passing the array to the object.
+	ex:
+	---
+		char []ch={'a', 'e', 'i', 'o', 'u'};
+		String s3=new String(ch);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
